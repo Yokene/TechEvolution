@@ -1326,7 +1326,6 @@ tbody{
     cursor: pointer;
 }
 
-/* линия от точки до следующей точки */
 .gpu-date-info::before{
     content: "";
     position: absolute;
